@@ -1,0 +1,461 @@
+Project: AI Cyber Vault
+
+Build ONLY Phase 16 – Frontend & Backend Integration.
+
+Frontend and Backend are already completed.
+
+Connect the frontend with backend APIs.
+
+================================
+
+Connect APIs
+
+Authentication
+
+Login
+
+Register
+
+Logout
+
+Forgot Password
+
+Reset Password
+
+Profile
+
+Dashboard
+
+Analytics
+
+Files
+
+Folders
+
+Notifications
+
+Settings
+
+Admin
+
+================================
+
+Implement
+
+Axios Instance
+
+Request Interceptor
+
+Response Interceptor
+
+JWT Authentication
+
+Refresh Token
+
+HTTP Only Cookies
+
+Protected Routes
+
+Admin Routes
+
+Loading State
+
+Error Boundary
+
+Toast Notifications
+
+React Query or Redux Integration
+
+================================
+
+Replace all dummy JSON with backend API responses.
+
+================================
+
+Requirements
+
+✔ Production Ready
+
+✔ Clean Architecture
+
+✔ Reusable API Services
+
+✔ Proper Error Handling
+
+✔ Loading Skeleton
+
+✔ Retry Failed Requests
+
+✔ Responsive
+
+Generate ONE FILE at a time.
+Build ONLY Phase 17 – Testing.
+
+================================
+
+Frontend Testing
+
+Responsive Testing
+
+Form Validation
+
+Component Testing
+
+Accessibility Testing
+
+Dark Mode Testing
+
+================================
+
+Backend Testing
+
+Authentication
+
+Authorization
+
+Upload APIs
+
+Encryption APIs
+
+Analytics APIs
+
+Admin APIs
+
+================================
+
+Write
+
+Unit Tests
+
+Integration Tests
+
+API Tests
+
+================================
+
+Use
+
+Jest
+
+Supertest
+
+React Testing Library
+
+================================
+
+Generate test files one by one.
+Build ONLY Phase 18.
+
+Optimize the complete project.
+
+================================
+
+Frontend
+
+Lazy Loading
+
+Code Splitting
+
+Image Optimization
+
+Memoization
+
+Bundle Optimization
+
+Caching
+
+Virtual Lists
+
+================================
+
+Backend
+
+Database Indexing
+
+Query Optimization
+
+Caching
+
+Compression
+
+Pagination
+
+Memory Optimization
+
+================================
+
+Requirements
+
+Improve Lighthouse Score
+
+Improve API Speed
+
+Optimize Bundle Size
+
+Generate one optimization at a time.
+Build ONLY Phase 19.
+
+Make the project enterprise-grade secure.
+
+================================
+
+Frontend
+
+Secure Route Protection
+
+XSS Prevention
+
+CSRF Protection
+
+Secure Storage
+
+================================
+
+Backend
+
+Helmet
+
+Rate Limiter
+
+CORS
+
+Input Sanitization
+
+NoSQL Injection Protection
+
+File Validation
+
+JWT Rotation
+
+Refresh Token Rotation
+
+HTTP Security Headers
+
+Password Policy
+
+================================
+
+Generate one security feature at a time.
+Build ONLY Phase 20.
+
+Generate complete documentation.
+
+================================
+
+Create
+
+README.md
+
+Installation Guide
+
+API Documentation
+
+Folder Structure
+
+Environment Variables
+
+Database Schema
+
+Architecture Diagram
+
+Deployment Guide
+
+Developer Guide
+
+Contribution Guide
+
+License
+
+================================
+
+Generate one document at a time.
+Build ONLY Phase 21.
+
+Deploy the project.
+
+================================
+
+Frontend
+
+Vercel
+
+Netlify
+
+================================
+
+Backend
+
+Render
+
+Railway
+
+Docker
+
+================================
+
+Database
+
+MongoDB Atlas
+
+================================
+
+Storage
+
+Cloudinary
+
+================================
+
+Configure
+
+Production Environment
+
+Environment Variables
+
+CORS
+
+Build Scripts
+
+Health Check
+
+================================
+
+Generate deployment files one at a time.
+Build ONLY Phase 22.
+
+================================
+
+Implement
+
+Application Logs
+
+Error Logs
+
+Activity Logs
+
+Server Monitoring
+
+Performance Monitoring
+
+Crash Reports
+
+Health Monitoring
+
+================================
+
+Use
+
+Morgan
+
+Winston
+
+Log Rotation
+
+================================
+
+Generate one file at a time.
+Build ONLY Phase 23.
+
+================================
+
+Implement
+
+Email Notifications
+
+Push Notifications
+
+Two Factor Authentication
+
+QR Code Sharing
+
+OCR
+
+PDF Export
+
+Excel Export
+
+Dark / Light Theme
+
+Audit Logs
+
+Version History
+
+Trash Recovery
+
+Auto Backup
+
+================================
+
+Generate one feature at a time.
+Build ONLY Phase 24.
+
+================================
+
+Convert project into PWA.
+
+Offline Support
+
+Installable App
+
+Push Notifications
+
+Background Sync
+
+Responsive Improvements
+
+================================
+
+Generate one file at a time.
+Build ONLY Phase 25.
+
+================================
+
+Configure
+
+Docker
+
+Docker Compose
+
+GitHub Actions
+
+Automatic Deployment
+
+Automatic Testing
+
+Automatic Build
+
+Linting
+
+Formatting
+
+================================
+
+Generate one configuration file at a time.
+Build ONLY Phase 26.
+
+================================
+
+Generate
+
+Professional README
+
+Feature List
+
+Technology Stack
+
+Architecture Diagram
+
+Project Screenshots
+
+Resume Description
+
+LinkedIn Description
+
+GitHub Description
+
+Demo Script
+
+Interview Questions
+
+================================
+
+Generate one file at a time.
